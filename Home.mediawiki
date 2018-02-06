@@ -1,0 +1,99 @@
+<h1>Optimization software by Professor M. J. D. Powell</h1>
+
+<p align="justify">
+Professor <a href="http://en.wikipedia.org/wiki/Michael_J._D._Powell">Michael
+J. D.</a> <a href="http://www.damtp.cam.ac.uk/user/na/people/Mike">Powell</a>&nbsp;kindly
+agreed to provide the source code of his numerical optimization
+software, as described below. The
+following&nbsp;<a href="http://mat.uc.pt/~zhang/software.html">description</a>
+was generously provided by
+Dr.<a href="http://mat.uc.pt/~zhang/index.html">Zaikun Zhang</a>, now at
+Hong Kong Polytechnic University.</p>
+
+<p align="justify">
+Each package here includes an &ldquo;email.txt&rdquo; file. This is an
+email from Professor Powell to Dr. Zhang giving details of the
+corresponding software. To use the software, you need a Fortran compiler
+(e.g., gfortran, g95, &nbsp;
+<a href="https://en.wikipedia.org/wiki/Intel_Fortran_Compiler">I</a>fort).
+Makefiles are provided for the usage under Unix, and they might need
+modifications according to your compiler. Plans are underway to provide
+Matlab,Python and (possibly) C interfaces.</p>
+
+<p align="justify">
+If you have problems in downloading, please feel free to
+<a href="mailto:nick.gould@stfc.ac.uk?subject=MJDP%20Powell%20software">contact
+me</a>. In case of technical questions on the code or the algorithms, you may
+also <a href="mailto:nick.gould@stfc.ac.uk,zaikunzhang@gmail.com?subject=MJDP%20Powell%20software%20Technical%20Question">contact us</a>
+and we will do our best to help.</p>
+
+<ul>
+	<li>
+        <p align="justify">
+	<strong>TOLMIN</strong>, an algorithm that minimizes a general differentiable nonlinear function subject to linear constraints. [<a href="http://link.springer.com/article/10.1007%2FBF01589118">paper</a>] [<a href="https://en.wikipedia.org/wiki/TOLMIN_(optimization_software)">wikipedia</a>]</p>
+	</li>
+</ul>
+
+<ul>
+	<li>
+        <p align="justify">
+	<strong>COBYLA</strong> (Constrained Optimization BY Linear Approximations), an algorithm that seeks the least value of a nonlinear function subject to nonlinear inequality constraints, without using derivatives of the objective function or the constraints. Implemented in Fortran 77 (single precision only). &nbsp;[<a href="http://link.springer.com/chapter/10.1007/978-94-015-8330-5_4">paper</a>] [<a href="http://en.wikipedia.org/wiki/COBYLA">wikipedia</a>]</p>
+	</li>
+</ul>
+
+<ul>
+	<li>
+        <p align="justify">
+	<strong>UOBYQA</strong> (Unconstrained Optimization BY Quadratic Approximation), an algorithm that solves unconstrained optimization problems without using derivatives. For general usage, <a href="#newuoa">NEWUOA</a> is recommended to replace UOBYQA. [<a href="http://link.springer.com/article/10.1007%2Fs101070100290">paper</a>] [<a href="http://en.wikipedia.org/wiki/UOBYQA">wikipedia</a>]</p>
+	</li>
+</ul>
+
+<ul>
+	<li>
+        <p align="justify">
+	<strong>NEWUOA</strong>, an algorithm that solves unconstrained optimization problems without using derivatives. In general it is much more efficient than <a href="#uobyqa">UOBYQA</a> and is capable of solving problems with several hundreds of variables. [<a href="http://www.damtp.cam.ac.uk/user/na/NA_papers/NA2004_08.pdf">paper</a>] [<a href="http://en.wikipedia.org/wiki/NEWUOA">wikipedia</a>]</p>
+	</li>
+</ul>
+
+<ul>
+	<li>
+        <p align="justify">
+	<strong>BOBYQA&nbsp;</strong>(Bound Optimization BY Quadratic Approximation), an algorithm that seeks the least value of a nonlinear function subject to bound constraints, without using derivatives of the objective function. [<a href="http://www.damtp.cam.ac.uk/user/na/NA_papers/NA2009_06.pdf">paper</a>] [<a href="http://en.wikipedia.org/wiki/BOBYQA">wikipedia</a>]</p>
+	</li>
+</ul>
+
+<ul>
+	<li>
+        <p align="justify">
+	<strong>LINCOA</strong> (LINearly Constrained Optimization Algorithm), an algorithm that seeks the least value of a nonlinear function subject to linear inequality constraints, without using derivatives of the objective function. &nbsp;[<a href="http://www.damtp.cam.ac.uk/user/na/NA_papers/NA2014_02.pdf">paper</a>] [<a href="http://en.wikipedia.org/wiki/LINCOA">wikipedia</a>]</p>
+	</li>
+</ul>
+
+<p align="justify">
+Each package may be downloaded from the ftp site</p>
+
+<p>
+<!--
+&nbsp; &nbsp; <a href="https://ccpforge.cse.rl.ac.uk/gf/project/powell/frs/">https://ccpforge.cse.rl.ac.uk/gf/project/powell/frs/</a></p>
+-->
+&nbsp; &nbsp; <a href="ftp://ftp.numerical.rl.ac.uk/pub/mjdp/">ftp://ftp.numerical.rl.ac.uk/pub/mjdp/</a></p>
+
+<p align="justify">
+Both compressed-tar (tar.gz) and zipped (gzip) versions are available. Alternatively, for Linux amd OSX users, he source files for all packages is available via the svn command</p>
+
+<p>
+&nbsp; &nbsp; svn checkout --username anonymous <a href="https://github.com/ralna/MJDP_software/trunk%C2%A0./powell">https://github.com/ralna/MJDP_software/trunk&nbsp;./powell</a></p>
+
+<p align="justify">
+(with a blank password if prompted), or by git via the command
+</p>
+
+<p>
+&nbsp; &nbsp; git clone <a href="https://github.com/ralna/MJDP_software%C2%A0./powell">https://github.com/ralna/MJDP_software&nbsp;./powell</a></p>
+
+<p align="justify">
+Professor Powell sadly passed away on April 19th, 2015. We will all miss him very much.</p>
+
+<p align="justify">
+Nick Gould, STFC-RAL, May 2015
+</p>
