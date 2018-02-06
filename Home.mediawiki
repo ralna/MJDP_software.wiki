@@ -6,7 +6,7 @@ J. D.</a> <a href="http://www.damtp.cam.ac.uk/user/na/people/Mike">Powell</a>&nb
 agreed to provide the source code of his numerical optimization
 software, as described below. The
 following&nbsp;<a href="http://mat.uc.pt/~zhang/software.html">description</a>
-was generously provided by
+was generously supplied by
 Dr.<a href="http://mat.uc.pt/~zhang/index.html">Zaikun Zhang</a>, now at
 Hong Kong Polytechnic University.</p>
 
